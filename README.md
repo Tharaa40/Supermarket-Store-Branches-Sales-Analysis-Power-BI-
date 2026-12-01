@@ -30,8 +30,8 @@ Add your dashboard screenshots here.
 Recommendations-->
 
 ## Files
-Portfolio Sales performance project.pbix – Power BI dashboard.
-Dataset Source - Kaggle [https://www.kaggle.com/datasets/surajjha101/stores-area-and-sales-data]
+1. Portfolio Sales performance project.pbix – Power BI dashboard.
+2. Dataset Source - Kaggle [https://www.kaggle.com/datasets/surajjha101/stores-area-and-sales-data]
 
 
 Done by me (Thaaraa40)

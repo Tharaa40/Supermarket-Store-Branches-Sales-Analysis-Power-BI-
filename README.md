@@ -18,7 +18,7 @@ This project analyses supermarket branch sales performance using Power BI. The o
 
 ## Dashboards
 ### Page 1- Sales Performance Overview
-Provides a high-level overview of supermarket sales performance through KPI cards, store rankings and customer traffic vs sales analysis
+Provides a high-level overview of supermarket sales performance through key performance indicators (KPIs) cards, store rankings and customer traffic vs sales analysis. Highlights overall sales performance and provides a snapshot of the business's operational scale and store performance.
 
 #### Dashboard Preview
 <img width="1342" height="757" alt="Overall sales performance page" src="https://github.com/user-attachments/assets/aca384c4-bbde-4232-b282-1a1763ec98eb" />
@@ -97,6 +97,45 @@ Uses 3 calculated DAX measures to evaluate store efficiency:
 - Data Analysis: Correlation exploration and store-level efficiency comparisons.
 - KPI Development: Sales per customer, sales per store area, and sales per item.
 - Data Granularity: Used Store ID to distinguish individual stores in scatter plots.
+
+### Page 4 - Store Action and Opportunity
+This page focuses on identifying potential sales improvement opportunities across the supermarket branches. It uses performance segmentation, average sales benchmarks and store level comparisons to identify stores that may require further investigation and highlight consistently strong performers.
+
+#### Dashboard Preview
+<img width="1371" height="770" alt="image" src="https://github.com/user-attachments/assets/2e9386dd-939b-47e4-979f-d0d28ece1624" />
+
+#### Key Visualisations
+1. <b>Store Performance Quadrant</b>
+  - Uses a scatter plot to classify stores based on daily customer traffic and total store sales.
+  - Incorporates average sales and average customer count reference lines to divide stores into 4 performance categories.
+  - Identifies strong performing stores, potential sales opportunities, niche performers and stores requiring further investigation.
+
+2. <b>Store Opportunity Table</b>
+  - Provides a detailed breakdown of individual store performance.
+  - Includes store ID, total sales, total customers, sales per customer, sales difference against the average benchmark, store area, items available and performance category.
+  - Uses conditional formatting to highlight performance differences and make potential improvement opportunities easier to identify.
+    
+3. <b>Opportunity KPI Cards</b>
+  Provides a summary of stores across 3 key performance indicators:
+  - Stores Below Average Sales: Counts stores generating sales below the average.
+  - High Traffic, Low Sales: Identifies stores with above average customer traffic but below average sales.
+  - Stores 20% Above Average Sales: Highlights stores generating at least 20% more sales than the average.
+
+#### Business Questions Addressed
+- How many stores are generating below average sales?
+- Which stores attract above average customer traffic but generate below average sales?
+- Which stores significantly outperform the overall sales average?
+- How are stores distributed across different sales and customer traffic performance categories?
+- Which stores should management prioritise for further investigation?
+- Which high performing stores could be used as benchmarks for other branches?
+
+#### Key Analytical Techniques
+- DAX: Developed performance classification measures using SWITCH, TRUE, CALCULATE, FILTER AND COUNTROWS.
+- Performance Segmentation: Classified stores into 4 categories based on average sales and customer traffic benchmarks.
+- Benchmark Analysis: Compared individual store performance against overall business averages.
+- Conditional Formatting: Applied dynamic color coding to identify performance categories and sales differences.
+- KPI Development: Created measures to identify below average stores, high traffic low sales stores and top performing stores.
+- Business Analysis: Translated store level performance data into potential management investigation areas
 
 ## Dataset Source
 The dataset was obtained from Kaggle: <a href="https://www.kaggle.com/datasets/surajjha101/stores-area-and-sales-data">Stores Areas and Sales Dataset</a>

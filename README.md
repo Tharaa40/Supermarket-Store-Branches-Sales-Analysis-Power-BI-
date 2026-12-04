@@ -30,19 +30,19 @@ This page provides a deeper analysis of individual store performance across 896 
 <img width="1370" height="770" alt="image" src="https://github.com/user-attachments/assets/6f50d1af-d8ae-406f-84fc-5af9341e0f40" />
 
 #### Key Visualisations
-1. Top 10 Stores by Sales
+1. <b>Top 10 Stores by Sales</b>
   - Identifies the 10 highest performing stores based on total sales.
   - Helps management recognize stores generating the highest revenue.
     
-2. Bottom 10 Stores by Sales
+2. <b>Bottom 10 Stores by Sales</b>
   - Highlights the 10 lowest performing stores.
   - Helps identify stores that may require further investigation.
     
-3. Sales Distribution across Stores
+3. <b>Sales Distribution across Stores</b>
   - Uses a histogram style column chart to show how total sales are distributed across the 896 stores.
   - Helps identify the most common sales ranges and understand variations in store performance.
     
-4. Store Performance Table
+4. <b>Store Performance Table</b>
   - Provides detailed breakdown of individual store performance.
   - Includes sales ranking, store ID, store sales, daily customer count, store area and items available.
   - Uses conditional formatting to make sales differences easier to identify.
@@ -59,7 +59,44 @@ This page provides a deeper analysis of individual store performance across 896 
 - Data Analysis: Sales distribution and store-level comparisons.
 - Conditional Formatting: Highlighting differences in store sales performance.
 
+### Page 3 - Sales Drivers & Store Efficiency
+This page explores the relationship between store characteristics and sales performance across 896 supermarket branches. It uses scatter plot analysis and sales efficiency KPIs to investigate how customer traffic, store area and product availability relate to store sales.
 
+#### Dashboard Preview
+<img width="1370" height="770" alt="image" src="https://github.com/user-attachments/assets/c5707a89-308e-4d21-b5dc-8c7fd60b852a" />
+
+#### Key Visualisations
+1. <b>Customer Count vs Store Sales</b>
+  - Uses a scatter plot to examine the relationship between daily customer traffic and total store sales.
+  - Helps investigate whether stores with higher customer traffic tend to generate higher sales.
+    
+2. <b>Store Area vs Sales</b>
+  - Examines the relationship between physical store size and total sales.
+  - Helps investigate whether larger stores generate higher revenue.
+    
+3. <b>Items Available vs Sales</b>
+  - Explores the relationship between the number of items available and total store sales.
+  - Helps investigate whether greater product availability is associated with higher sales performance.
+    
+4. <b>Sales Efficiency KPIs</b>
+Uses 3 calculated DAX measures to evaluate store efficiency:
+  - Sales per customer: Measures average sales generated per customer across individual stores.
+  - Sales per Store Area: Measures average sales generated per unit of store area.
+  - Sales per Item: Measures average sales relative to the number of items available in each store.
+
+#### Business Questions Addressed
+- Is there a relationship between daily customer traffic and store sales?
+- Do larger stores necessarily generate higher sales?
+- Does the number of items available influence store sales performance?
+- How efficiently do stores generate sales relative to customer traffic?
+- Which stores generate more revenue relative to their physical size and product availability?
+
+#### Key Analytical Techniques
+- DAX: Created calculated measures using AVERAGEX, VALUES, CALCULATE, and DIVIDE.
+- Data Visualisation: Scatter plots to explore relationships between numerical variables.
+- Data Analysis: Correlation exploration and store-level efficiency comparisons.
+- KPI Development: Sales per customer, sales per store area, and sales per item.
+- Data Granularity: Used Store ID to distinguish individual stores in scatter plots.
 
 ## Dataset Source
 The dataset was obtained from Kaggle: <a href="https://www.kaggle.com/datasets/surajjha101/stores-area-and-sales-data">Stores Areas and Sales Dataset</a>
